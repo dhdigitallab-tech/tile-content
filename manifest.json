@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "images": [
     {
       "id": "easy-001",
@@ -143,6 +143,78 @@
       "credit": "AI-generated, original artwork",
       "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-018.webp",
       "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-018-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-019",
+      "title": "Artwork E019",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-019.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-019-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-020",
+      "title": "Artwork E020",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-020.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-020-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-021",
+      "title": "Artwork E021",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-021.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-021-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-022",
+      "title": "Artwork E022",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-022.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-022-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-023",
+      "title": "Artwork E023",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-023.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-023-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-024",
+      "title": "Artwork E024",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-024.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-024-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-025",
+      "title": "Artwork E025",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-025.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-025-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-026",
+      "title": "Artwork E026",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-026.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-026-thumb.webp",
+      "difficulty": "easy"
+    },
+    {
+      "id": "easy-027",
+      "title": "Artwork E027",
+      "credit": "AI-generated, original artwork",
+      "url": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-027.webp",
+      "thumbUrl": "https://dhdigitallab-tech.github.io/tile-content/images/easy/easy-027-thumb.webp",
       "difficulty": "easy"
     }
   ]
